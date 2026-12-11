@@ -53,7 +53,7 @@ XF86AudioRaiseVolume
 XF86AudioLowerVolume
 	~/.config/sxhkd/scripts/volume.sh -2%
 XF86AudioMute
-	pactl set-sink-mute 0 toggle; mpc pause-if-playing
+	pactl set-sink-mute 0 toggle; ~/.config/sxhkd/scripts/volume.sh +0%
 
 ################################################################
 
