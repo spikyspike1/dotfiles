@@ -70,5 +70,6 @@ sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
 
 # done
 
-sudo systemctl enable --now dbus
-sudo systemctl enable --now lightdm
+sudo systemctl enable dbus
+sudo systemctl enable lightdm
+sudo systemctl soft-reboot
