@@ -61,6 +61,10 @@ XF86AudioMute
 super + alt + q
 #	bspc {quit,wm -r}
 	bspc quit
+
+super + alt + s
+	betterlockscreen -l & sleep 0.5; systemctl suspend
+
 # close and kill
 super + {_,shift + }w
 	bspc node -{c,k}
