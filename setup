@@ -11,11 +11,9 @@ sudo pacman -S --noconfirm base-devel bash-completion i3lock bspwm btop curl exf
 
 cp -r files/user/. /home/$SETUPUSER/
 
-sudo cp -r files/etc/. /etc/
-sudo cp -r files/usr/. /usr/
-sudo cp -r files/efi/. /efi/
+sudo cp -r files/root/. /
 
-mkdir /home/$SETUPUSER/screenshots
+mkdir /home/$SETUPUSER/Screenshots
 mkdir /home/$SETUPUSER/Videos
 
 # font
@@ -29,7 +27,7 @@ git clone --recursive https://github.com/akinomyoga/ble.sh.git
 
 make -C ble.sh install PREFIX=/home/$SETUPUSER/.local
 
-files/installstarship.sh -f
+files/other/installstarship.sh -f
 
 cd i3lock-color
 sh install-i3lock-color.sh
@@ -51,7 +49,7 @@ sudo pacman-key --lsign-key F3B607488DB35A47
 sudo pacman --noconfirm -U \
 https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-keyring-20240331-1-any.pkg.tar.zst \
 https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-mirrorlist-27-1-any.pkg.tar.zst
-sudo cp files/pacman.conf /etc/
+sudo cp files/other/pacman.conf /etc/
 sudo pacman -Syu --noconfirm
 sudo pacman -S --noconfirm linux-cachyos linux-cachyos-headers
 
