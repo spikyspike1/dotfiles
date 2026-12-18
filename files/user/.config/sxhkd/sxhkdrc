@@ -16,7 +16,7 @@ super + e
 super + Escape
 	rofi -show run
 Print
-	flameshot gui --path ~/screenshots/
+	flameshot gui --path ~/Screenshots/
 alt + Escape
 	kitty htop
 super + r

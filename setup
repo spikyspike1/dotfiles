@@ -13,7 +13,7 @@ cp -r files/user/. /home/$SETUPUSER/
 
 sudo cp -r files/root/. /
 
-mkdir /home/$SETUPUSER/screenshots
+mkdir /home/$SETUPUSER/Screenshots
 mkdir /home/$SETUPUSER/Videos
 
 # font

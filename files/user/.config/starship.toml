@@ -73,8 +73,8 @@ truncation_symbol = "…/"
 [directory.substitutions]
 "Documents" = "󰈙 "
 "Downloads" = " "
-"music" = "󰝚 "
-"Pictures" = " "
+"Music" = "󰝚 "
+"Screenshots" = " "
 "Videos" = " "
 
 [git_branch]
