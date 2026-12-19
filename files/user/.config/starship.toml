@@ -76,6 +76,7 @@ truncation_symbol = "…/"
 "Music" = "󰝚 "
 "Screenshots" = " "
 "Videos" = " "
+".config" = " "
 
 [git_branch]
 symbol = ""
