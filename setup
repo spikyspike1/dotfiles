@@ -72,6 +72,8 @@ sudo sysctl --system
 
 sudo locale-gen
 
+sudo resolvconf -u
+
 sudo chmod -R u+rw /etc/wireguard/
 sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
 
