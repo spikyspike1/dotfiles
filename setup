@@ -4,8 +4,21 @@ export SETUPUSER=$USER
 
 # install packages
 
+sudo pacman-key --init
+sudo pacman-key --populate
+
+sudo pacman-key --recv-keys F3B607488DB35A47 --keyserver keyserver.ubuntu.com
+sudo pacman-key --lsign-key F3B607488DB35A47
+
+sudo pacman --noconfirm -U \
+https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-keyring-20240331-1-any.pkg.tar.zst \
+https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-mirrorlist-27-1-any.pkg.tar.zst
+
+sudo cp files/other/pacman.conf /etc/
+
 sudo pacman -Syu --noconfirm
-sudo pacman -S --noconfirm base-devel bash-completion i3lock bspwm btop curl exfatprogs fastfetch feh flameshot git htop kitty lightdm gnome-themes-extra mpc mpd mpd-mpris mpv ncmpcpp ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono noto-fonts-cjk noto-fonts-emoji noto-fonts nvme-cli pavucontrol pulseaudio pcmanfm picom polybar qemu ranger refind rofi sl smartmontools sxhkd testdisk tldr tmux vim w3m xorg-xinit xorg xorg-server bc imagemagick wget zip unzip ttf-jetbrains-mono cpupower vulkan-intel gimp plymouth chrony pacman-contrib terminus-font cdrtools virtualbox cantarell-fonts sbctl openssh vi lightdm-webkit2-greeter acpi stress dunst libnotify brightnessctl pamixer ttf-jetbrains-mono-nerd obs-studio sof-firmware libfdk-aac openresolv wireguard-tools xorg-xcalc fuse alsa-utils arch-install-scripts playerctl linux-headers rsync 7zip
+
+sudo pacman -S --noconfirm base-devel bash-completion i3lock bspwm sxhkd curl exfatprogs fastfetch feh flameshot git htop kitty lightdm gnome-themes-extra mpc mpd mpd-mpris mpv ncmpcpp ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono noto-fonts-cjk noto-fonts-emoji noto-fonts pavucontrol pulseaudio pcmanfm picom polybar refind rofi smartmontools vim xorg-xinit xorg xorg-server bc imagemagick wget zip unzip ttf-jetbrains-mono cpupower plymouth chrony pacman-contrib terminus-font virtualbox cantarell-fonts sbctl openssh lightdm-webkit2-greeter stress dunst libnotify brightnessctl pamixer ttf-jetbrains-mono-nerd obs-studio sof-firmware libfdk-aac openresolv wireguard-tools xorg-xcalc fuse playerctl rsync 7zip pinta linux-headers linux-cachyos linux-cachyos-headers
 
 # copy files
 
@@ -20,7 +33,7 @@ mkdir /home/$SETUPUSER/Videos
 
 sudo systemctl restart systemd-vconsole-setup.service 
 
-# install non-packaged things
+# install non-packaged programs
 
 git clone https://github.com/Raymo111/i3lock-color.git
 git clone --recursive https://github.com/akinomyoga/ble.sh.git
@@ -34,35 +47,29 @@ sh install-i3lock-color.sh
 cd ..
 
 wget https://raw.githubusercontent.com/betterlockscreen/betterlockscreen/main/install.sh -O - -q | sudo bash -s system
+
 curl -s https://updates.zen-browser.app/install.sh | sh
+
 sudo chmod +x /usr/bin/zen
 
 rm -rf ble.sh i3lock-color
-
-# install the cachyos kernel
-
-sudo pacman-key --init
-sudo pacman-key --populate
-
-sudo pacman-key --recv-keys F3B607488DB35A47 --keyserver keyserver.ubuntu.com
-sudo pacman-key --lsign-key F3B607488DB35A47
-sudo pacman --noconfirm -U \
-https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-keyring-20240331-1-any.pkg.tar.zst \
-https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-mirrorlist-27-1-any.pkg.tar.zst
-sudo cp files/other/pacman.conf /etc/
-sudo pacman -Syu --noconfirm
-sudo pacman -S --noconfirm linux-cachyos linux-cachyos-headers
 
 # finish
 
 sudo systemctl enable --now chronyd
 sudo systemctl enable --now cpupower.service
+
 gsettings set org.gnome.desktop.interface color-scheme prefer-dark
+
 sudo timedatectl set-timezone Europe/Warsaw
+
 sudo plymouth-set-default-theme macOS -R
+
 sudo hwclock --systohc
 sudo sysctl --system
+
 sudo locale-gen
+
 sudo chmod -R u+rw /etc/wireguard/
 sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
 
@@ -70,4 +77,5 @@ sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
 
 sudo systemctl enable dbus
 sudo systemctl enable lightdm
+
 sudo systemctl soft-reboot
