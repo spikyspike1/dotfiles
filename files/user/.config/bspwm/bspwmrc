@@ -7,6 +7,7 @@ bspc monitor -d 1 2 3 4 5
 xrdb -merge /home/spike/.Xresources 
 xsetroot -cursor_name left_ptr
 xset r rate 200 48
+xset s off
 
 bspc config border_width         2px
 bspc config window_gap          12
