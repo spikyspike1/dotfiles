@@ -11,4 +11,5 @@ picom &
 polybar &
 xset r rate 200 48 &
 mpd-mpris &
+/home/spike/.config/bspwm/scripts/battery.sh &
 #bspc wm -r &

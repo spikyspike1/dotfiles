@@ -42,7 +42,9 @@ if (( vol1 % 2 != 0 )); then
     pactl set-sink-volume 0 "${vol1}%"
 fi
 
-sleep 10
+sleep 2
 
-~/.config/bspwm/scripts/updates.sh &
 ~/.config/bspwm/scripts/battery.sh &
+
+sleep 7
+~/.config/bspwm/scripts/updates.sh &
