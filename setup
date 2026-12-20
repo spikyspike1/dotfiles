@@ -60,6 +60,17 @@ sudo pacman -Syu --noconfirm
 
 sudo pacman -S --noconfirm linux-cachyos linux-cachyos-headers
 
+# rEFInd and secure boot
+
+sudo refind-install
+
+sudo sbctl create-keys
+sudo sbctl enroll-keys -m
+
+sudo find /efi -type f -iname '*.efi' -print0 | while IFS= read -r -d '' file; do
+	sudo sbctl sign -s "$file"
+done
+
 # finish
 
 sudo systemctl enable --now chronyd
@@ -81,9 +92,9 @@ sudo resolvconf -u
 sudo chmod -R u+rw /etc/wireguard/
 sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
 
-# done
-
 sudo systemctl enable dbus
 sudo systemctl enable lightdm
+
+# reboot
 
 sudo systemctl soft-reboot
