@@ -1,5 +1,16 @@
 #!/bin/bash
 
-xset s 6
-betterlockscreen -l
-xset s off
+mute=$(pamixer --get-mute)
+echo $mute
+if $mute; then
+	xset s 5
+	betterlockscreen -l
+	xset s off
+else
+	mpc pause-if-playing
+	pactl set-sink-mute 0 on
+	xset s 5
+	betterlockscreen -l
+	xset s off
+	pactl set-sink-mute 0 off
+fi
