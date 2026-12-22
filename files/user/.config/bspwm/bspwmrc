@@ -46,6 +46,3 @@ fi
 sleep 2
 
 ~/.config/bspwm/scripts/battery.sh &
-
-sleep 7
-~/.config/bspwm/scripts/updates.sh &
