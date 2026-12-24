@@ -6,7 +6,7 @@ export SETUPUSER=$USER
 
 sudo pacman -Syu --noconfirm
 
-sudo pacman -S --noconfirm base-devel bash-completion i3lock bspwm sxhkd curl exfatprogs fastfetch feh flameshot git htop kitty lightdm gnome-themes-extra mpc mpd mpd-mpris mpv ncmpcpp ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono noto-fonts-cjk noto-fonts-emoji noto-fonts pavucontrol pulseaudio pcmanfm picom polybar refind rofi smartmontools vim xorg-xinit xorg xorg-server bc imagemagick wget zip unzip ttf-jetbrains-mono cpupower plymouth chrony pacman-contrib terminus-font virtualbox cantarell-fonts sbctl openssh lightdm-webkit2-greeter stress dunst libnotify brightnessctl pamixer ttf-jetbrains-mono-nerd obs-studio sof-firmware libfdk-aac openresolv wireguard-tools xorg-xcalc fuse playerctl rsync 7zip pinta linux-headers
+sudo pacman -S --noconfirm base-devel bash-completion i3lock bspwm sxhkd curl exfatprogs fastfetch feh flameshot git htop kitty lightdm gnome-themes-extra mpc mpd mpd-mpris mpv ncmpcpp ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-mono noto-fonts-cjk noto-fonts-emoji noto-fonts pavucontrol pulseaudio pcmanfm picom polybar refind rofi smartmontools vim xorg-xinit xorg xorg-server xorg-xcalc bc imagemagick wget zip unzip ttf-jetbrains-mono cpupower plymouth chrony pacman-contrib terminus-font virtualbox cantarell-fonts sbctl openssh lightdm-webkit2-greeter stress dunst libnotify brightnessctl pamixer ttf-jetbrains-mono-nerd obs-studio sof-firmware libfdk-aac openresolv wireguard-tools fuse playerctl rsync 7zip pinta linux-headers
 
 # copy files
 
@@ -19,7 +19,7 @@ mkdir /home/$SETUPUSER/Videos
 
 # font
 
-sudo systemctl restart systemd-vconsole-setup.service 
+sudo systemctl restart systemd-vconsole-setup.service
 
 # install non-packaged programs
 
