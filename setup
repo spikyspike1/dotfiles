@@ -89,9 +89,6 @@ sudo locale-gen
 
 sudo resolvconf -u
 
-sudo chmod -R u+rw /etc/wireguard/
-sudo chown -R $SETUPUSER:$SETUPUSER /etc/wireguard/
-
 sudo systemctl enable dbus
 sudo systemctl enable lightdm
 
