@@ -5,9 +5,9 @@
 	   "type": "file",
 	"source": "/home/spike/.config/fastfetch/arch.txt",
 	    "color": {
-      "1": "#ffb2ff",
-      "2": "#ffb2ff",
-      "3": "#ffb2ff"
+      "1": "#ff66cc",
+      "2": "#ff66cc",
+      "3": "#ff66cc"
     }},
     "display": {
         "separator": " "
