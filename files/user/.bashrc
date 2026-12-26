@@ -19,16 +19,13 @@ alias poweroff='systemctl poweroff'
 alias soft-reboot='systemctl soft-reboot'
 
 alias clr='clear'
+alias del-history='history -cw'
 
 if [[ -n "$TERM_PROGRAM" || -n "$KITTY_WINDOW_ID" ]]; then
 	eval "$(starship init bash)"
-	if [ -f /usr/share/bash-completion/bash_completion ]; then
-		source /usr/share/bash-completion/bash_completion
-	fi
-	shopt -s histappend
+	source /usr/share/bash-completion/bash_completion
 	source ~/.local/share/blesh/ble.sh
-	ble-face -s syntax_error 'fg=#ff8280'
-	ble-face -s auto_complete 'fg=#666666'
+	shopt -s histappend
 fi
 
 export PATH="$PATH:/home/spike/.local/bin"

@@ -1,0 +1,2 @@
+ble-face -s syntax_error 'fg=#ff8280'
+ble-face -s auto_complete 'fg=#666666'
