@@ -1,0 +1,38 @@
+#!/bin/sh
+
+connection_status() {
+    if [ -f "$config" ]; then
+        connection=$(wg show "$config_name" 2>/dev/null | head -n 1 | awk '{print $NF }')
+        if [ "$connection" = "$config_name" ]; then
+            echo "1"
+        else
+            echo "2"
+        fi
+    else
+        echo "3"
+    fi
+}
+
+config="/etc/wireguard/proton.conf"
+config_name=$(basename "${config%.*}")
+
+case "$1" in
+--toggle)
+    if [ "$(connection_status)" = "1" ]; then
+        wg-quick down "$config" 2>/dev/null
+	echo "down"
+    else
+        wg-quick up "$config" 2>/dev/null
+	echo "up"
+    fi
+    ;;
+*)
+    if [ "$(connection_status)" = "1" ]; then
+        echo "󰒘"
+    elif [ "$(connection_status)" = "3" ]; then
+        echo "󰫝"
+    else
+        echo "󰦜"
+    fi
+    ;;
+esac

@@ -19,7 +19,7 @@ Defaults secure_path="/usr/local/sbin:/usr/local/bin:/usr/bin"
 root ALL=(ALL:ALL) ALL
 
 %wheel ALL=(ALL:ALL) ALL
-%wheel ALL=(ALL:ALL) NOPASSWD: /usr/bin/test, /usr/bin/wg, /usr/bin/wg-quick, /usr/bin/reboot, /usr/bin/poweroff, /usr/bin/plymouth, /usr/bin/plymouthd
+%wheel ALL=(ALL:ALL) NOPASSWD: /usr/bin/reboot, /usr/bin/poweroff, /etc/polybar/vpn.sh
 
 Defaults passprompt="=> Enter password: "
 Defaults badpass_message="  Incorrect password!"

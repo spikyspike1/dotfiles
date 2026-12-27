@@ -4,7 +4,7 @@ pkill -f '/bin/bash /home/spike/.config/bspwm/scripts/battery.sh'
 pkill -f '/bin/bash /home/spike/.config/bspwm/scripts/updates.sh'
 pkill sxhkd
 pkill picom
-pkill polybar
+pkill polybar --signal SIGKILL
 pkill dunst
 sxhkd &
 picom &

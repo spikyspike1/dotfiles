@@ -42,7 +42,10 @@ if (( vol1 % 2 != 0 )); then
     vol1=$((vol1 + 1))
     pactl set-sink-volume 0 "${vol1}%"
 fi
+sleep 1
 
-sleep 2
+polybar-msg hook vpn 1
+
+sleep 1
 
 ~/.config/bspwm/scripts/battery.sh &
