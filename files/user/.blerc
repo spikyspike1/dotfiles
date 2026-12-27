@@ -1,4 +1,4 @@
-ble-face -s syntax_error 'fg=#ff8280'
+ble-face -s syntax_error 'fg=#ff8280,underline'
 ble-face -s auto_complete 'fg=#666666'
 
 bleopt exec_errexit_mark=$'\e[38;5;217m %d\e[0m\n '

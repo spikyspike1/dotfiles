@@ -171,8 +171,6 @@ fun display_password_callback (prompt, bullets)
     motif.sprite.SetOpacity(0);
     anim.sprite.SetOpacity(0);
 	
-    dialog.prompt_sprite.SetImage(Image.Text(prompt, 1.0, 1.0, 1.0));
-dialog.prompt_sprite.SetPosition(5000,5000,5000);
     for (index = 0; dialog.bullet[index] || index < bullets; index++)
       { 
 	
@@ -233,6 +231,28 @@ if (status != "password") {
   }}}
 
 Plymouth.SetBootProgressFunction(progress_callback);
+#----------------------------------------- Text --------------------------------
+font = "Monospace 10";
+
+boot_text = "Starting";
+shutdown_text = "Shutting down";
+reboot_text = "Rebooting";
+
+if (Plymouth.GetMode() == "boot") {
+	text.image = Image.Text(boot_text,255,255,255,1, font);
+	text.sprite = Sprite(text.image);
+	text.sprite.SetPosition((Window.GetWidth() - text.image.GetWidth()) / 2, 710, 0);
+	}
+else if (Plymouth.GetMode() == "shutdown") {
+	text.image = Image.Text(shutdown_text,255,255,255,1, font);
+	text.sprite = Sprite(text.image);
+	text.sprite.SetPosition((Window.GetWidth() - text.image.GetWidth()) / 2, 710, 0);
+	}
+else if (Plymouth.GetMode() == "reboot") {
+	text.image = Image.Text(reboot_text,255,255,255,1, font);
+	text.sprite = Sprite(text.image);
+	text.sprite.SetPosition((Window.GetWidth() - text.image.GetWidth()) / 2, 710, 0);
+	}
 
 #----------------------------------------- Quit --------------------------------
 
