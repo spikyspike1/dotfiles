@@ -1,7 +1,7 @@
 #!/bin/bash
 
 mute=$(pamixer --get-mute)
-echo $mute
+
 if $mute; then
 	betterlockscreen -l & sleep 0.5; systemctl suspend
 else

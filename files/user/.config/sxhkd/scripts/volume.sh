@@ -1,7 +1,9 @@
 #!/bin/bash
 
 pactl set-sink-volume 0 "$1"
+
 volume=$(pamixer --get-volume)
+
 if [ $volume -gt 100 ]; then
 	pactl set-sink-volume 0 100%
 fi
