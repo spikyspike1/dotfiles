@@ -1,13 +1,17 @@
 #!/bin/bash
 
 mute=$(pamixer --get-mute)
-echo $mute
+
+mpc pause-if-playing
+
+dunstify -C 9990
+dunstify -C 9991
+
 if $mute; then
 	xset s 5
 	betterlockscreen -l
 	xset s off
 else
-	mpc pause-if-playing
 	pactl set-sink-mute 0 on
 	xset s 5
 	betterlockscreen -l
