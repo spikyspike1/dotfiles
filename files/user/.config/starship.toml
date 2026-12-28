@@ -2,7 +2,7 @@
 
 format = """
 $cmd_duration\
-[](red)\
+[╭](red)\
 $os\
 $username\
 [](bg:peach fg:red)\
@@ -25,8 +25,9 @@ $python\
 $conda\
 [](fg:sapphire bg:lavender)\
 $time\
-[ ](fg:lavender)\
+[](fg:lavender)\
 $line_break\
+[╰─ ](red)\
 $character"""
 
 add_newline = false
@@ -156,16 +157,12 @@ style = "bg:lavender"
 format = '[[  $time ](fg:crust bg:lavender)]($style)'
 
 [line_break]
-disabled = true
+disabled = false
 
 [character]
 disabled = false
 success_symbol = '[](bold fg:green)'
 error_symbol = '[](bold fg:red)'
-vimcmd_symbol = '[](bold fg:green)'
-vimcmd_replace_one_symbol = '[](bold fg:lavender)'
-vimcmd_replace_symbol = '[](bold fg:lavender)'
-vimcmd_visual_symbol = '[](bold fg:yellow)'
 
 [cmd_duration]
 show_milliseconds = true
