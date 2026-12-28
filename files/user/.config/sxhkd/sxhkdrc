@@ -8,7 +8,7 @@ XF86AudioMicMute
 super + q
 	kitty
 super + l
-        /usr/bin/lock-screen
+        /usr/local/bin/lock-screen
 super + b
 	/usr/bin/zen
 super + e
@@ -20,7 +20,7 @@ Print
 alt + Escape
 	kitty htop
 super + r
-	/usr/bin/restart-bspwm
+	/usr/local/bin/restart-bspwm
 super + Control_R
 	~/.config/sxhkd/scripts/keyboard.sh
 ##############################################################

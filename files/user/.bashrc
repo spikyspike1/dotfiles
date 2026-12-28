@@ -21,6 +21,8 @@ alias soft-reboot='systemctl soft-reboot'
 alias clr='clear'
 alias del-history='history -cw'
 
+alias cp="cp -v"
+
 if [[ -n "$TERM_PROGRAM" || -n "$KITTY_WINDOW_ID" ]]; then
 	eval "$(starship init bash)"
 	source /usr/share/bash-completion/bash_completion
