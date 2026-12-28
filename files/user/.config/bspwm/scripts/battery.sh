@@ -6,7 +6,7 @@ while true; do
     level=$(cat /sys/class/power_supply/BAT0/capacity)
     if [ "$level" -ne "$prev" ]; then
         if [ "$level" -le 10 ]; then
-        	dunstify -a System -u critical "Battery is at $level%! Plug in the charger."
+        	dunstify -a "Battery low" -u critical "Battery is at $level%! Plug in the charger."
 	fi
         prev=$level
     fi
