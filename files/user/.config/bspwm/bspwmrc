@@ -9,18 +9,18 @@ xsetroot -cursor_name left_ptr
 xset r rate 190 80
 xset s off
 
-bspc config border_width         2px
-bspc config window_gap          12
-bspc config focus_follows_pointer true
-bspc config single_monocle 	 true
-bspc config gapless_monocle 	 true
+bspc config border_width			2px
+bspc config window_gap          	12
+bspc config focus_follows_pointer 	true
+bspc config single_monocle			true
+bspc config gapless_monocle			true
 
-bspc config split_ratio          0.5
-bspc config borderless_monocle   true
+bspc config split_ratio          	0.5
+bspc config borderless_monocle   	true
 
-bspc config normal_border_color '#FF66CC'
-bspc config focused_border_color '#FF66CC'
-bspc config active_border_color '#FF66CC'
+bspc config normal_border_color 	'#808080'
+bspc config focused_border_color 	'#FF66CC'
+bspc config active_border_color 	'#FF66CC'
 
 bspc rule -a Dunst layer=above
 bspc rule -a XCalc state=floating
