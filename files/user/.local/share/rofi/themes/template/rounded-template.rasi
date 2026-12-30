@@ -34,7 +34,7 @@ inputbar {
     border-color:       @bg3;
 
     border:         2px;
-    border-radius:  16px;
+    border-radius:  15px;
 
     padding:    8px 16px;
     spacing:    8px;
@@ -45,14 +45,14 @@ prompt {
     text-color: @fg2;
 }
 
-entry {
+/*entry {
     placeholder:        "Search";
     placeholder-color:  @fg3;
-}
+}*/
 
 message {
     margin:             12px 0 0;
-    border-radius:      16px;
+    border-radius:      15px;
     border-color:       @bg2;
     background-color:   @bg2;
 }
@@ -74,7 +74,7 @@ listview {
 element {
     padding:        8px 16px;
     spacing:        8px;
-    border-radius:  16px;
+    border-radius:  15px;
 }
 
 element normal active {
