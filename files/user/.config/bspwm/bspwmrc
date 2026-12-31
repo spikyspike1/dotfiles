@@ -9,10 +9,10 @@ xsetroot -cursor_name left_ptr
 xset r rate 190 80
 xset s off
 
-bspc config border_width			2px
-bspc config window_gap          	12
+bspc config border_width			0px
+bspc config window_gap          	20
 bspc config focus_follows_pointer 	true
-bspc config single_monocle			true
+bspc config single_monocle			false
 bspc config gapless_monocle			true
 
 bspc config split_ratio          	0.5
