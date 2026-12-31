@@ -5,7 +5,7 @@
     font:   "Jetbrains Mono 12";
 
     background-color:   transparent;
-    text-color:         @fg0;
+    text-color:         #ffffff;
 
     margin:     0px;
     padding:    0px;
@@ -31,10 +31,10 @@ mainbox {
 
 inputbar {
     background-color:   @bg1;
-    border-color:       @bg3;
+    border-color:       #ff66cc;
 
     border:         2px;
-    border-radius:  15px;
+    border-radius:  10px;
 
     padding:    8px 16px;
     spacing:    8px;
@@ -52,8 +52,8 @@ prompt {
 
 message {
     margin:             12px 0 0;
-    border-radius:      15px;
-    border-color:       @bg2;
+    border-radius:      10px;
+    border-color:       #ff66cc;
     background-color:   @bg2;
 }
 
@@ -74,7 +74,7 @@ listview {
 element {
     padding:        8px 16px;
     spacing:        8px;
-    border-radius:  15px;
+    border-radius:  10px;
 }
 
 element normal active {
@@ -86,7 +86,7 @@ element alternate active {
 }
 
 element selected normal, element selected active {
-    background-color:   @bg3;
+    background-color:   #ff66cc;
 }
 
 element-icon {
